@@ -79,8 +79,8 @@ This project makes that possible by building a full **Retrieval-Augmented Genera
 ### 1️⃣ Clone & Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/RAG-based_AI-TEACHING_ASSISTANT.git
-cd RAG-based_AI-TEACHING_ASSISTANT
+git clone https://github.com/YOUR_USERNAME/rag-ai-teaching-assistant.git
+cd rag-ai-teaching-assistant
 pip install -r requirements.txt
 ```
 
