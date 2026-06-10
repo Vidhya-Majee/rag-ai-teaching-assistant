@@ -1,0 +1,41 @@
+# ===== Generated Data =====
+embeddings.joblib
+jsons/
+response.txt
+
+# ===== Media Files =====
+rag_sample-videos/
+rag_all_audios/
+*.mp3
+*.mp4
+*.webm
+*.wav
+
+# ===== Backup / Duplicate =====
+COPY_Project-2-RAG-based-ai/
+
+# ===== Draft / Scratch Scripts =====
+speech_to_text_raw.py
+speech_to_mp3_to_json_SAMPLE.py
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.code-workspace
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+.env
+venv/
+.venv/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini

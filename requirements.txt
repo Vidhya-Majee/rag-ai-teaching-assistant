@@ -1,0 +1,21 @@
+# Audio & Video Processing
+moviepy
+pydub
+ffmpeg-python
+
+# Speech to Text (Transcription)
+openai-whisper
+
+# Data Processing
+pandas
+numpy
+
+# Embeddings - BGE-M3 via Ollama (install Ollama separately)
+requests
+
+# Vector Search & Serialization
+joblib
+scikit-learn
+
+# Utilities
+tqdm
